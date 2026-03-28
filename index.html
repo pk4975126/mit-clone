@@ -1,0 +1,143 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <frameset cols="20% ,80%">
+            <frame name="left" src="left.html">
+                <frame name="right" src="right.html">
+        </frameset>
+       
+    </head>
+    <body bgcolor="#00f0f">
+      
+       <h1 >heading 1</h1>
+       <b>H</b>yper <b>T</b>ext <b>M</b>arkup <b>L</b>anguage
+       <q>some text</q>
+       H <sub>2</sub>O
+       <br>
+       n <sup>2</sup>
+       rs.<del>2000</del>1500
+       <hr>
+       <b>L</b>ist
+       <ul type="square">
+        <li>unordered list</li>
+        <li>ordered list</li>
+        <li>difinition list</li>
+       </ul>
+       <ol type="I" start="3">
+        <li>unordered list</li>
+        <li>ordered list</li>
+        <li>difinition list</li>
+       </ol>
+       <dl>
+        <dt>list</dt>
+        <dd>unorderd ,ordered and defination list</dd>
+        <dt>html</dt>
+        <dd>html is case insensetive language</dd>
+        <dt>defination list</dt>
+        <dd>outer most tag dl</dd>
+        <dd>for term is dt</dd>
+        <dd>for discription dd</dd>
+        <dd>one dt can have more than one dd tag &copy; &alpha;</dd>
+       </dl>
+       <hr>
+       <b>T</b>able
+       <table border="1">
+        <caption >Marks</caption>
+        <tr><th>Name</th><th>Math</th>
+        <th>Physics</th><th>chemistry</th></tr>
+        <tr><td>prashant</td><td>80</td><td>90</td><td>99</td></tr>
+        <tr><td>Mohan</td><td>95</td><td>92</td><td>100</td></tr>
+        <tr><td>Anshika</td><td>99</td><td>93</td>
+        <td>98</td></tr>
+       </table>
+       <br>
+       <table border="1">
+        <caption >Marks</caption>
+        <tr>
+            <th rowspan="2">Name</th>
+            <th colspan="3">Subjects</th>
+        </tr>
+        <tr><th>Math</th><th>Physics</th><th>chemistry</th></tr>
+        <tr> <td>Prasant</td><td>82</td><td>95</td><td>99</td>
+        </tr>
+        <tr><td>Sushant</td><td>98</td><td>85</td><td>96</td></tr>
+        <tr><td>Adarsh</td><td>94</td><td>90</td><td>93</td></tr>
+       </table>
+       <table  border="5" cellspacing="6" cellpadding="3">
+        <caption ><b>Marks</b></caption>
+        <tr >
+            <th rowspan="2">Name</th>
+            <th colspan="3">Subjects</th>
+        </tr>
+        <tr>
+            <th>Math</th><th>Physics</th><th>Chemistry</th>
+        </tr>
+        <tr  align="center"><td>Prashant</td><td>82</td><td>95</td><td>99</td></tr>
+        <tr bgcolor="pink" align="center"><td>Suahant</td><td>98</td><td bgcolor="ff00ff">85</td><td>99</td></tr>
+        <tr align="center"><td>Adarsh</td><td>94</td><td>90</td><td>93</td></tr>
+       </table>
+       <table border="3" cellspacing="3" cellpadding="3" align="center" >
+        <caption>Attendence</caption>
+        <tr ><th rowspan="2">Name</th><th colspan="3">Subjects</th></tr>
+        <tr><td>Hindi</td><td>English</td><td>Sansktit</td></tr>
+        <tr align="center"><td>Himani</td><td>85</td><td>95</td><td>82</td></tr>
+        <tr align="center"><td>Vani</td><td>92</td><td>93</td><td>83</td></tr>
+        <tr align="center"><td>sikha</td><td>97</td><td>86</td><td>94</td></tr>
+       </table>
+       <br>
+       <hr>
+       <b >Form</b>
+       <br>
+        <pre>
+        Name    :  <input type="text" name="name" placeholder="Enter your name">
+        Userid  :  <input type="text" name="userid" placeholder="Enter your userid">
+        password:  <input type="password" name="pass" placeholder="Enter your password">
+        </pre>
+        which of the following items do you have? <br><label for="car">
+        <input type="checkbox" name="car" value="yes" id="car">Car  </label><br>
+        <label for="computer">
+        <input type="checkbox" name="computer" value="yes" id="computer">Computer </label> <br>
+        <label for="camera">
+         <input type="checkbox" name="camera" value="yes" id="camera">camera
+         </label>
+         <br>
+         Gender: <br>
+         <input type="radio" name="Gender" value="Male">Male <br>
+         <input type="radio" name="Gender" value="Female">Female <br>
+         <input type="radio" name="Gender" value="Trans">Trans <br>
+         Marital status: <br>
+         <select name="Marital" id="Marital">
+            <option value="Married">Married</option>
+            <option value="Unmarrid">Single</option>
+            <option value="Divorced">Divorced</option>
+            <option value="Widowed">Widowed</option>
+         </select>
+         <br>             
+         Educational qualification:  <br>   
+         <select name="Education" id="Education"><option value="10th">Secondry</option>
+        <option value="12th">Higher secondry</option><option value="Ug">Gradution</option>
+    <option value="Pg">Post gradution</option></select><br>
+    Comment: <br>
+    <textarea name="Comment" id="Comment" rows="4" cols="20" placeholder="Enter your comment here"></textarea><br>
+    Select a question file <br>
+    <input type="file" name="Question" ><br>
+    <input type="submit" value="Upload">
+    <br>
+    <input type="button" value="Logout"><br>
+    <button style="color: #ff0352;">Cart</button><br>
+    <button>cart <img src="OIP.jpg" width="15" ></button><br>
+    <br>
+    <input type="submit" value="Send">
+    <input type="reset" value="Restore Default" onclick="return confirm('Do you really want to reset the form?')">
+    <hr>
+    <h3 align="center" id="Frame"><b >Frame</b></h3>
+    
+
+
+     <iframe src="https://www.wikipedia.org/" frameborder="0" height="500px" width="400px">browser does not support</iframe>
+    
+    </body>
+    </html>
